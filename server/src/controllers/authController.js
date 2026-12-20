@@ -90,3 +90,11 @@ export const loginUser = async (req, res) => {
         });
     }
 };
+
+// Get current logged-in user (protected route)
+export const getMe = async (req, res) => {
+    res.json({
+        success: true,
+        user: req.user
+    });
+};
