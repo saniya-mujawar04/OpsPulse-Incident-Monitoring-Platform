@@ -183,7 +183,7 @@ I used Code0 inside VS Code to review code and plan improvements.
 ### 1. Reviewing monitor.js
 I asked Code0 to review the monitoring logic for bugs and race conditions.
 
-![Code0 monitor review](Downloads/code0_monitor.png)
+![Code0 monitor review](code0_monitor.png)
 
 ### 2. SSRF review of healthChecker.js
 I asked Code0 which SSRF cases my URL validation misses.
