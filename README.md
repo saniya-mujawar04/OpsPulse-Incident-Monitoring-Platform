@@ -180,7 +180,7 @@ I used Code0 inside VS Code to review code and plan improvements. Details in [do
 
 ## Code0 Tasks
 ### 1. Reviewing monitor.js
-![Code0 monitor review](docs/screenshots/code0-1-auth.png)
+![Code0 monitor review](code0-1-auth.png)
 
 
 ## Author
