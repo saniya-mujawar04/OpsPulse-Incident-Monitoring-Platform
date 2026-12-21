@@ -176,7 +176,7 @@ Manual API testing with Postman and browser testing: auth, service CRUD, SSRF bl
 - Monitoring runs in the API process (single instance)
 
 ## AI Development Experience (Code0)
-I used Code0 inside VS Code to review code and plan improvements. Details in [docs/code0-usage.md](docs/code0-usage.md).
+I used Code0 inside VS Code to review code and plan improvements.
 
 ## Code0 Tasks
 
