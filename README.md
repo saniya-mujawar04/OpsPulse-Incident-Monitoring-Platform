@@ -193,7 +193,7 @@ I asked Code0 which SSRF cases my URL validation misses.
 ### 3. Auth controller review
 I asked Code0 to suggest improvements for validation and error handling in `authController.js`. It suggested using a schema library such as Zod, normalizing inputs and moving validation into middleware. These are listed as future work.
 
-![Code0 auth review](code0_auth.png)
+![Code0 auth review](code0_Auth.png)
 
 
 ## Author
