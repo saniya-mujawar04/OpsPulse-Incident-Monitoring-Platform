@@ -164,6 +164,25 @@ Screenshots of the application dashboard and authentication pages will be added 
 - Service performance analytics.
 - Deployment to cloud platforms.
 
+## Testing
+Manual API testing with Postman and browser testing: auth, service CRUD, SSRF blocking, down detection, duplicate-incident guard.
+
+## Known Limitations
+- Incident list/status UI and timeline not built yet
+- No automated tests (Jest/Supertest) yet
+- Roles are user/admin only; no organization model
+- No Zod validation, analytics charts or public status page
+- Uptime is check-based (last 24h), not continuous availability
+- Monitoring runs in the API process (single instance)
+
+## AI Development Experience (Code0)
+I used Code0 inside VS Code to review code and plan improvements. Details in [docs/code0-usage.md](docs/code0-usage.md).
+
+## Code0 Tasks
+### 1. Reviewing monitor.js
+![Code0 monitor review](docs/screenshots/code0-1-auth.png)
+
+
 ## Author
 
 **Saniya Mujawar**
