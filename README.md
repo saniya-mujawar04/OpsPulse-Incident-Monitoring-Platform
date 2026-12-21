@@ -165,7 +165,28 @@ Screenshots of the application dashboard and authentication pages will be added 
 - Deployment to cloud platforms.
 
 ## Testing
-Manual API testing with Postman and browser testing: auth, service CRUD, SSRF blocking, down detection, duplicate-incident guard.
+Manual API testing with Postman and browser testing:
+
+User Registration and Login
+
+Service CRUD Operations
+
+SSRF Protection
+
+Service Down Detection
+
+Duplicate Incident Prevention
+
+Postman API Testing
+
+1. User Authentication
+![Login API](login.png)
+
+2. Get Services
+![Get Services API](services.png)
+
+3. Add Service
+![Add Service API](addservice.png)
 
 ## Known Limitations
 - Incident list/status UI and timeline not built yet
