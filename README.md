@@ -147,14 +147,14 @@ Screenshots of the application dashboard and authentication pages will be added 
 ### Login Page
 ![Login Page](ss11.png)
 
-### Registration Page
-![Register Page](ss12.png)
+### Dashboard Overview
+![Dashboard](ss12.png)
 
-### Dashboard
-![Dashboard](ss13.png)
+### Add Service
+![Add Service](ss13.png)
 
 ### Service Monitoring
-![Services](ss14.png)
+![Services Monitoring](ss14.png)
 
 ## Future Improvements
 
