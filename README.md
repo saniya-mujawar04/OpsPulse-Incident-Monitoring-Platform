@@ -154,7 +154,7 @@ Screenshots of the application dashboard and authentication pages will be added 
 ![Add Service](ss13.png)
 
 ### Service Monitoring
-![Services Monitoring](ss14.png)
+![Services Monitoring](14.png)
 
 ## Future Improvements
 
