@@ -186,7 +186,7 @@ Postman API Testing
 ![Get Services API](services.png)
 
 3. Add Service
-![Add Service API](addservice.png)
+![Add Service API](add_service.png)
 
 ## Known Limitations
 - Incident list/status UI and timeline not built yet
