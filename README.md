@@ -180,7 +180,7 @@ Duplicate Incident Prevention
 Postman API Testing
 
 1. User Authentication
-![Login API](login.png)
+![Login API](loginpagetest.png)
 
 2. Get Services
 ![Get Services API](services.png)
