@@ -179,8 +179,21 @@ Manual API testing with Postman and browser testing: auth, service CRUD, SSRF bl
 I used Code0 inside VS Code to review code and plan improvements. Details in [docs/code0-usage.md](docs/code0-usage.md).
 
 ## Code0 Tasks
+
 ### 1. Reviewing monitor.js
-![Code0 monitor review](code0_monitor.png)
+I asked Code0 to review the monitoring logic for bugs and race conditions.
+
+![Code0 monitor review](docs/screenshots/code0_monitor.png)
+
+### 2. SSRF review of healthChecker.js
+I asked Code0 which SSRF cases my URL validation misses.
+
+![Code0 SSRF review](docs/screenshots/code0_ssrf.png)
+
+### 3. Auth controller review
+I asked Code0 to suggest improvements for validation and error handling in `authController.js`. It suggested using a schema library such as Zod, normalizing inputs and moving validation into middleware. These are listed as future work.
+
+![Code0 auth review](docs/screenshots/code0_auth.png)
 
 
 ## Author
