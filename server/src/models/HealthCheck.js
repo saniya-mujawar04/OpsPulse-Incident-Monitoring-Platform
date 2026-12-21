@@ -1,14 +1,39 @@
 import mongoose from "mongoose";
 
-const healthCheckSchema = new mongoose.Schema({
-  serviceId: { type: mongoose.Schema.Types.ObjectId, ref: "Service", required: true },
-  status: { type: String, enum: ["success", "failure", "timeout"], required: true },
-  statusCode: Number,
-  responseTime: Number,
-  error: String,
-  checkedAt: { type: Date, default: Date.now },
-});
+const healthCheckSchema = new mongoose.Schema(
+  {
+    serviceId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "Service",
+      required: true,
+    },
+    status: {
+      type: String,
+      enum: ["success", "failure", "timeout"],
+      required: true,
+    },
+    statusCode: {
+      type: Number,
+      default: null,
+    },
+    responseTime: {
+      type: Number,
+      default: 0,
+    },
+    error: {
+      type: String,
+      default: null,
+    },
+    checkedAt: {
+      type: Date,
+      default: Date.now,
+    },
+  },
+  {
+    timestamps: true,
+  }
+);
 
-healthCheckSchema.index({ serviceId: 1, checkedAt: -1 });
+const HealthCheck = mongoose.model("HealthCheck", healthCheckSchema);
 
-export default mongoose.model("HealthCheck", healthCheckSchema);
+export default HealthCheck;
